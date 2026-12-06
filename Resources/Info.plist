@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Sahi</string>
+	<key>CFBundleExecutable</key>
+	<string>Sahi</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.ialwaleed.sahi</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>ar</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>Sahi</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSHasLocalizedDisplayName</key>
+	<true/>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright © 2026 Alwaleed Alfayez. MIT License.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Sahi needs this to see Wi-Fi network names, so it can join your backup network. It never reads your location.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Sahi needs this to see Wi-Fi network names, so it can join your backup network. It never reads your location.</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/iAlwaleed/sahi/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>KhlQb7lxTFBfUrbUQl4mXAx5BuQWb3F15ynZOOttW0U=</string>
+</dict>
+</plist>
